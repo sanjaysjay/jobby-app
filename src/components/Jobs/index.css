@@ -1,0 +1,65 @@
+.jobs-container {
+  background-color: #000000;
+  min-height: 100vh;
+  padding: 20px;
+  color: #ffffff;
+  display: flex;
+  font-family: 'Roboto';
+}
+
+.sidebar-container {
+  width: 25%;
+}
+
+.jobs-content {
+  width: 75%;
+  margin-left: 20px;
+}
+
+.profile-card {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.profile-image {
+  width: 60px;
+}
+
+.search-container {
+  display: flex;
+  border: 1px solid #64748b;
+  width: 400px;
+}
+
+.search-input {
+  flex-grow: 1;
+  height: 40px;
+  background-color: transparent;
+  border: none;
+  color: #ffffff;
+  padding-left: 10px;
+}
+
+.search-button {
+  width: 60px;
+  background-color: #272727;
+  border: none;
+  color: #ffffff;
+}
+
+.jobs-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.job-card {
+  background-color: #272727;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.company-logo {
+  width: 60px;
+}
